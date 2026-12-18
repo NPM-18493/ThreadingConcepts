@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="TaskParallelLibary/TaskParallelLibary.csproj" />
   <Project Path="ThreadPoolExample\ThreadPoolExample.csproj" />
 </Solution>
