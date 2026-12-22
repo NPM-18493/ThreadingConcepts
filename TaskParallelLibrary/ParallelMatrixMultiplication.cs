@@ -1,4 +1,4 @@
-namespace TaskParallelLibary;
+namespace TaskParallelLibrary;
 
 public static class ParallelMatrixMultiplication
 {
